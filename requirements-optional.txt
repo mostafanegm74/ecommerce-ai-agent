@@ -1,0 +1,2 @@
+# only for AGENT_MODEL=claude
+anthropic>=2.21
